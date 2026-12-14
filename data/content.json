@@ -1,0 +1,899 @@
+{
+  "NexOilGas": {
+    "sections": {
+      "Header": {
+        "variants": {
+          "NexOilGasHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Aurelva Hotels & Resorts",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/",
+                "active": true
+              },
+              {
+                "name": "About",
+                "href": "/about",
+                "active": false
+              },
+              {
+                "name": "Rooms",
+                "href": "/rooms",
+                "active": false
+              },
+              {
+                "name": "Blog",
+                "href": "/blog",
+                "active": false
+              }
+            ],
+            "button": "Contact",
+            "buttonHref": "/contact"
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "NexOilGasHero1": {
+            "backgroundImage": "/hero.png",
+            "backgroundAlt": "Aurelva Hotels & Resorts infinity pool overlooking the Mediterranean coast",
+            "headingLine1": "Check in.",
+            "headingLine2": "Float away.",
+            "subtitle": "A little closer to paradise.",
+            "ctaText": "Book your escape",
+            "ctaHref": "/rooms",
+            "scrollLabel": "SCROLL",
+            "scrollTarget": "#about",
+            "quickContactHref": "#contact",
+            "quickContactLabel": "Contact concierge"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexOilGasAbout1": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "ABOUT AURELVA",
+            "headingLine1": "More than a stay.",
+            "headingLine2": "A state of bliss.",
+            "description": "Tucked between the sea and the sky, Aurelva is a place to slow down, reconnect and make memories that stay with you.",
+            "ctaText": "Discover our story",
+            "ctaHref": "/about",
+            "primaryImage": "/about-1.webp",
+            "primaryImageAlt": "Sunlit stone terrace with bougainvillea and loungers overlooking the sea",
+            "secondaryImage": "/about-2.webp",
+            "secondaryImageAlt": "Infinity pool and coastal cliffs at Aurelva Hotels & Resorts"
+          }
+        }
+      },
+      "Rooms": {
+        "variants": {
+          "NexOilGasRooms1": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "ROOMS & SUITES",
+            "headingPart1": "Your room,",
+            "headingPart2": "your rhythm.",
+            "tagline": "Wake up somewhere wonderful.",
+            "items": [
+              {
+                "slug": "deluxe-room",
+                "title": "Deluxe Room",
+                "guests": "2 guests",
+                "size": "32 m²",
+                "image": "/room-1.webp",
+                "imageAlt": "Deluxe Room opening onto a sunlit Mediterranean garden terrace",
+                "href": "/rooms/deluxe-room",
+                "featured": false,
+                "pricePerNight": "$420 / night",
+                "bedType": "King Bed",
+                "view": "Sunlit Garden & Terrace",
+                "description": "Opening directly onto fragrant bougainvillea steps and limestone paths, the Deluxe Room pairs warm travertine textures with crisp linen bedding and natural morning light.",
+                "highlights": [
+                  "Private arched garden terrace",
+                  "Walk-in limestone rain shower",
+                  "Artisanal espresso bar and organic bath botanicals",
+                  "Complimentary breakfast on the coastal terrace"
+                ]
+              },
+              {
+                "slug": "superior-room",
+                "title": "Superior Room",
+                "guests": "2 guests",
+                "size": "38 m²",
+                "image": "/room-2.webp",
+                "imageAlt": "Superior Room with arched balcony overlooking the sea",
+                "href": "/rooms/superior-room",
+                "featured": false,
+                "pricePerNight": "$540 / night",
+                "bedType": "King Bed",
+                "view": "Panoramic Sea Arch",
+                "description": "Framed by a sunlit stone arch overlooking the Mediterranean horizon, the Superior Room offers an intimate balcony for morning coffee and unhurried coastal evenings.",
+                "highlights": [
+                  "Arched sea-view balcony with bistro seating",
+                  "Handwoven coastal textiles and oak furnishings",
+                  "Deep soaking tub and rain shower",
+                  "Evening turndown with herbal tea service"
+                ]
+              },
+              {
+                "slug": "premium-room",
+                "title": "Premium Room",
+                "guests": "3 guests",
+                "size": "45 m²",
+                "image": "/room-3.webp",
+                "imageAlt": "Premium Room with private ocean-view terrace and pergola",
+                "href": "/rooms/premium-room",
+                "featured": true,
+                "pricePerNight": "$680 / night",
+                "bedType": "King Bed + Daybed",
+                "view": "Unobstructed Ocean Horizon",
+                "description": "Our signature oceanfront retreat features sliding glass doors that open onto a spacious pergola terrace with lounge chairs, olive trees, and sweeping sea views.",
+                "highlights": [
+                  "Expansive private pergola lounge terrace",
+                  "Indoor-outdoor Mediterranean living layout",
+                  "Priority cabanas at the infinity pool",
+                  "Complimentary private airport transfer"
+                ]
+              },
+              {
+                "slug": "luxury-suite",
+                "title": "Luxury Suite",
+                "guests": "4 guests",
+                "size": "75 m²",
+                "image": "/room-4.webp",
+                "imageAlt": "Luxury Suite living area with beamed ceilings and arched windows",
+                "href": "/rooms/luxury-suite",
+                "featured": false,
+                "pricePerNight": "$980 / night",
+                "bedType": "Primary King + Separate Lounge",
+                "view": "180° Coastline & Sea",
+                "description": "Designed for extended coastal stays, the Luxury Suite blends beamed timber ceilings, arched limestone windows, a separate living salon, and private dining space.",
+                "highlights": [
+                  "Separate sunlit living and dining salon",
+                  "Dedicated concierge and private terrace dining",
+                  "Double limestone vanity and soaking tub",
+                  "Complimentary sunset aperitif service"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Amenities": {
+        "variants": {
+          "NexOilGasAmenities1": {
+            "eyebrow": "AMENITIES & FACILITIES",
+            "headingLine1": "Everything you need,",
+            "headingLine2": "nothing to rush.",
+            "sideTitle": "Make every moment yours.",
+            "sideDescription": "Curated spaces and experiences for total relaxation, connection, and coastal living.",
+            "featured": {
+              "slug": "infinity-pool",
+              "title": "Infinity Pool",
+              "description": "A stunning oceanfront infinity pool with sweeping Mediterranean views.",
+              "image": "/am-5.webp",
+              "imageAlt": "Oceanfront infinity pool with yellow-flowered pergola and loungers",
+              "href": "/services/infinity-pool-lounging"
+            },
+            "items": [
+              {
+                "slug": "spa-wellness",
+                "title": "Spa & Wellness",
+                "description": "Rejuvenating treatments for mind, body, and spirit.",
+                "image": "/am-3.webp",
+                "imageAlt": "Stone-walled spa sanctuary with sea view arch and massage bed",
+                "href": "/services/coastal-spa-rituals"
+              },
+              {
+                "slug": "coastal-dining",
+                "title": "Coastal Dining",
+                "description": "Mediterranean flavors with a stunning sea view.",
+                "image": "/am-2.webp",
+                "imageAlt": "Open-air coastal terrace restaurant overlooking the Mediterranean",
+                "href": "/dining"
+              },
+              {
+                "slug": "fitness-studio",
+                "title": "Fitness Studio",
+                "description": "A modern, light-filled space to move and recharge.",
+                "image": "/am-4.webp",
+                "imageAlt": "Sunlit fitness studio with arched windows overlooking the sea",
+                "href": "/services/personal-fitness-studio"
+              },
+              {
+                "slug": "private-beach",
+                "title": "Private Beach",
+                "description": "An exclusive shoreline for pure, uninterrupted ease.",
+                "image": "/am-1.webp",
+                "imageAlt": "Private sandy cove with yellow striped loungers and umbrella",
+                "href": "/services/private-beach-cabanas"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NexOilGasWhyChooseUs1": {
+            "eyebrow": "WHY CHOOSE US",
+            "headingLine1": "Stay somewhere",
+            "headingLine2": "extraordinary.",
+            "sideDescription": "Thoughtful details, effortless comfort, and a place that feels entirely yours.",
+            "image": "/why-choose-us.webp",
+            "imageAlt": "Sunlit stone terrace with yellow blossoms and sea view at Aurelva",
+            "items": [
+              {
+                "icon": "hospitality",
+                "title": "Warm, Personal Hospitality",
+                "description": "A warm, personal welcome from a dedicated team."
+              },
+              {
+                "icon": "location",
+                "title": "Incredible Coastal Location",
+                "description": "A breathtaking Mediterranean coastline at your doorstep."
+              },
+              {
+                "icon": "design",
+                "title": "Designed for Slow Living",
+                "description": "Timeless Mediterranean style with modern comfort."
+              },
+              {
+                "icon": "experiences",
+                "title": "Memorable Experiences",
+                "description": "Curated moments that bring the spirit of the coast to life."
+              }
+            ]
+          }
+        }
+      },
+      "Reviews": {
+        "variants": {
+          "NexOilGasReviews1": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "GUEST REVIEWS",
+            "headingLine1": "Good days become",
+            "headingLine2": "golden memories.",
+            "sideText": "The little moments that stay with you.",
+            "featuredImage": "/review.webp",
+            "featuredImageAlt": "Mediterranean sea view with yellow blossoms from Aurelva",
+            "prevLabel": "Previous review",
+            "nextLabel": "Next review",
+            "items": [
+              {
+                "id": "luca-r",
+                "rating": 5,
+                "quote": "A truly special stay — beautiful views, warm service, and an atmosphere that feels like home.”",
+                "author": "Luca R.",
+                "initials": "LR",
+                "role": "Sample review",
+                "featured": false
+              },
+              {
+                "id": "sophie-m",
+                "rating": 5,
+                "quote": "From the moment we arrived, everything felt effortless. The ocean views, the thoughtful service, and the peaceful atmosphere made it a stay we’ll never forget.",
+                "author": "Sophie M.",
+                "initials": "SM",
+                "role": "Sample review",
+                "featured": true
+              },
+              {
+                "id": "marco-b",
+                "rating": 5,
+                "quote": "The perfect escape. Relaxed, refined, and surrounded by the kind of beauty that makes you slow down and savor.”",
+                "author": "Marco B.",
+                "initials": "MB",
+                "role": "Sample review",
+                "featured": false
+              }
+            ]
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "NexOilGasFAQ1": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+            "headingLine1": "Before you",
+            "headingLine2": "float away.",
+            "description": "Everything you need to know before your coastal escape.",
+            "ctaText": "Get in touch",
+            "ctaHref": "/contact",
+            "image": "/review.webp",
+            "imageAlt": "Mediterranean coastline view with yellow blossoms at Aurelva",
+            "items": [
+              {
+                "id": "check-in-out",
+                "question": "What are the check-in and check-out times?",
+                "answer": "Check your reservation confirmation for arrival and departure details. Our team is happy to assist with special requests.",
+                "defaultOpen": true
+              },
+              {
+                "id": "book-room",
+                "question": "How can I book a room or suite?",
+                "answer": "You can reserve directly through our rooms page or reach out to our concierge team for tailored recommendations and availability.",
+                "defaultOpen": false
+              },
+              {
+                "id": "dining-wellness",
+                "question": "Are dining and wellness services available?",
+                "answer": "Yes, guests enjoy full access to our coastal terrace dining, spa sanctuary treatments, and sunlit fitness studio throughout their stay.",
+                "defaultOpen": false
+              },
+              {
+                "id": "airport-transfer",
+                "question": "Can I arrange an airport transfer?",
+                "answer": "Private chauffeur and coastal transfer arrangements can be scheduled ahead of arrival through our guest services team.",
+                "defaultOpen": false
+              },
+              {
+                "id": "family-friendly",
+                "question": "Is the resort suitable for families?",
+                "answer": "Yes, our suites and private beach areas are thoughtfully designed to welcome couples, families, and small groups alike.",
+                "defaultOpen": false
+              },
+              {
+                "id": "change-cancel",
+                "question": "How do I change or cancel my reservation?",
+                "answer": "Reservation updates or cancellations can be requested via your booking confirmation link or by contacting our reservations desk.",
+                "defaultOpen": false
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexOilGasContact1": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "CONTACT US",
+            "headingLine1": "Your escape",
+            "headingLine2": "starts here.",
+            "description": "Let's make your time by the sea something special.",
+            "image": "/contact.webp",
+            "imageAlt": "Sunlit limestone reception lounge with arched sea view at Aurelva",
+            "channels": [
+              {
+                "icon": "mail",
+                "title": "Email us",
+                "linkText": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              },
+              {
+                "icon": "bell",
+                "title": "Call us",
+                "linkText": "+1 000-000-000",
+                "href": "tel:+1000000000"
+              }
+            ],
+            "form": {
+              "title": "Let’s get in touch",
+              "firstNameLabel": "First name",
+              "firstNamePlaceholder": "Enter your first name",
+              "lastNameLabel": "Last name",
+              "lastNamePlaceholder": "Enter your last name",
+              "emailLabel": "Email address",
+              "emailPlaceholder": "Enter your email address",
+              "phoneLabel": "Phone number (optional)",
+              "phonePlaceholder": "Enter your phone number",
+              "topicLabel": "What can we help you with?",
+              "topicPlaceholder": "Select an option",
+              "topicOptions": [
+                "Room & Suite Reservations",
+                "Dining & Spa Bookings",
+                "Airport Transfers",
+                "Private Events & Gatherings",
+                "General Enquiries"
+              ],
+              "messageLabel": "Your message",
+              "messagePlaceholder": "Tell us how we can help...",
+              "submitText": "Send message",
+              "successMessage": "Thank you for reaching out. Our concierge team will respond shortly."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NexOilGasFooter1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Aurelva Hotel & Resort",
+            "tagline": "A little closer to paradise.",
+            "email": "info@xyz.com",
+            "phone": "+1 000-000-000",
+            "social": [
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "columns": [
+              {
+                "title": "Explore",
+                "links": [
+                  { "name": "Home", "href": "/" },
+                  { "name": "About Us", "href": "/about" },
+                  { "name": "Rooms & Suites", "href": "/rooms" },
+                  { "name": "Blog", "href": "/blog" }
+                ]
+              },
+              {
+                "title": "Your stay",
+                "links": [
+                  { "name": "Experiences", "href": "/experiences" },
+                  { "name": "Dining", "href": "/dining" },
+                  { "name": "Testimonials", "href": "/testimonials" },
+                  { "name": "FAQ", "href": "/faq" },
+                  { "name": "Contact Us", "href": "/contact" }
+                ]
+              }
+            ],
+            "cta": {
+              "heading": "Ready to escape?",
+              "buttonText": "Book your stay",
+              "buttonHref": "/rooms",
+              "linkText": "Contact us",
+              "linkHref": "/contact"
+            },
+            "bottomBar": {
+              "copyright": "© 2026 Aurelva Hotel & Resort.",
+              "links": []
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "NexOilGasBlog1": {
+            "eyebrow": "THE AURELVA JOURNAL",
+            "headingPart1": "Stories from",
+            "headingPart2": "the coast.",
+            "sideDescription": "Reflections on Mediterranean living, seasonal cuisine, and slow days by the sea.",
+            "viewAllText": "View all stories",
+            "viewAllHref": "/blog",
+            "readMoreText": "Read story",
+            "items": [
+              {
+                "slug": "taste-of-summer-coastal-dining",
+                "category": "Dining",
+                "date": "May 18, 2026",
+                "readTime": "4 min read",
+                "title": "A Taste of Summer: Inside Our Coastal Kitchen",
+                "excerpt": "How sun-ripened citrus, wild herbs, and morning-caught seafood shape our open-air terrace menu.",
+                "image": "/am-2.webp",
+                "imageAlt": "Open-air coastal terrace dining overlooking the Mediterranean sea",
+                "href": "/blog/taste-of-summer-coastal-dining",
+                "paragraphs": [
+                  "Every morning at Aurelva begins with deliveries from small coastal fishing boats and hillside orchards just inland from the cliffs. Our kitchen team builds the day's menu around what is brightest and freshest at dawn.",
+                  "Beneath woven pergola lanterns, lunch unfolds slowly with chilled local white wines, wood-fired sea bream dressed in lemon olive oil, and heirloom tomatoes still warm from the sun.",
+                  "As dusk settles over the water, our terrace transitions into candlelit tasting courses that celebrate simple Mediterranean ingredients prepared with quiet care."
+                ]
+              },
+              {
+                "slug": "art-of-slow-mornings",
+                "category": "Wellness",
+                "date": "May 09, 2026",
+                "readTime": "3 min read",
+                "title": "The Art of Slow Mornings by the Sea",
+                "excerpt": "Simple rituals from our stone-walled spa sanctuary designed to quiet the mind and restore balance.",
+                "image": "/am-3.webp",
+                "imageAlt": "Limestone spa sanctuary with sea view arch and warm sunlight",
+                "href": "/blog/art-of-slow-mornings",
+                "paragraphs": [
+                  "True rest is rarely hurried. At Aurelva, mornings are intentionally unscheduled—starting with warm light filtering through limestone arches and the distant hush of waves below.",
+                  "Inside our spa sanctuary, therapists combine cold-pressed olive oil, wild rosemary, and warm coastal stones to release tension without rushing the body's natural rhythm.",
+                  "After each ritual, guests linger on the quiet sea-view terrace with herbal infusions before stepping back into the warmth of the Mediterranean day."
+                ]
+              },
+              {
+                "slug": "hidden-coves-mediterranean-escape",
+                "category": "Experiences",
+                "date": "April 26, 2026",
+                "readTime": "5 min read",
+                "title": "Hidden Coves & Quiet Horizons Along the Coast",
+                "excerpt": "Explore secluded sandy shorelines, sunlit cliffs, and private boat routes just minutes from Aurelva.",
+                "image": "/am-1.webp",
+                "imageAlt": "Private sandy cove with yellow striped loungers and clear turquoise water",
+                "href": "/blog/hidden-coves-mediterranean-escape",
+                "paragraphs": [
+                  "Beyond our private cove, the coastline curves into dozens of sheltered limestone inlets reachable only by footpath or wooden boat.",
+                  "Our concierge maps custom half-day coastal routes tailored to calm morning waters, packing artisanal picnics and chilled citrus refreshments for the journey.",
+                  "Whether you anchor for an afternoon swim or simply watch the cliffs shift from gold to rose at sunset, the coast rewards those who take the scenic route."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "PageBanner": {
+        "variants": {
+          "AboutBanner": {
+            "backgroundImage": "/hero.webp",
+            "backgroundAlt": "Aurelva Hotels & Resorts Mediterranean coastline and infinity pool",
+            "eyebrow": "ABOUT AURELVA",
+            "headingPart1": "Our Story,",
+            "headingPart2": "by the sea.",
+            "description": "Discover the spirit of slow Mediterranean living, warm hospitality, and effortless coastal comfort.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "About", "href": "/about" }
+            ]
+          },
+          "ServicesBanner": {
+            "backgroundImage": "/am-5.webp",
+            "backgroundAlt": "Aurelva Hotels & Resorts oceanfront infinity pool and sunlit terrace",
+            "eyebrow": "OUR SERVICES",
+            "headingPart1": "Curated for",
+            "headingPart2": "effortless stays.",
+            "description": "From private beach cabanas to bespoke wellness rituals, every detail is arranged around your rhythm.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Services", "href": "/services" }
+            ]
+          },
+          "ContactBanner": {
+            "backgroundImage": "/contact.webp",
+            "backgroundAlt": "Sunlit limestone reception lounge with arched sea view at Aurelva",
+            "eyebrow": "CONTACT US",
+            "headingPart1": "We’re here,",
+            "headingPart2": "by the sea.",
+            "description": "Reach out to our concierge and reservations team for bespoke stay planning, dining, and private transfers.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Contact", "href": "/contact" }
+            ]
+          },
+          "RoomsBanner": {
+            "backgroundImage": "/room-3.webp",
+            "backgroundAlt": "Premium Room with ocean-view terrace at Aurelva Hotels & Resorts",
+            "eyebrow": "ROOMS & SUITES",
+            "headingPart1": "Your room,",
+            "headingPart2": "your rhythm.",
+            "description": "Sunlit limestone suites and private sea-view terraces crafted for unhurried coastal living.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Rooms", "href": "/rooms" }
+            ]
+          },
+          "ExperiencesBanner": {
+            "backgroundImage": "/am-1.webp",
+            "backgroundAlt": "Private Mediterranean cove with turquoise waters at Aurelva",
+            "eyebrow": "EXPERIENCES",
+            "headingPart1": "Moments",
+            "headingPart2": "worth savoring.",
+            "description": "From sunlit infinity pools and private coves to restorative spa rituals, experience the coast at your own pace.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Experiences", "href": "/experiences" }
+            ]
+          },
+          "DiningBanner": {
+            "backgroundImage": "/am-2.webp",
+            "backgroundAlt": "Open-air coastal terrace dining overlooking the Mediterranean",
+            "eyebrow": "COASTAL DINING",
+            "headingPart1": "Seasonal flavors,",
+            "headingPart2": "ocean views.",
+            "description": "Open-air Mediterranean cuisine shaped by local harvests, morning-caught seafood, and golden-hour aperitifs.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Dining", "href": "/dining" }
+            ]
+          },
+          "BlogBanner": {
+            "backgroundImage": "/why-choose-us.webp",
+            "backgroundAlt": "Sunlit Mediterranean terrace at Aurelva Hotels & Resorts",
+            "eyebrow": "THE AURELVA JOURNAL",
+            "headingPart1": "Stories from",
+            "headingPart2": "the coast.",
+            "description": "Reflections on Mediterranean living, seasonal cuisine, and slow days by the sea.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Journal", "href": "/blog" }
+            ]
+          },
+          "TestimonialsBanner": {
+            "backgroundImage": "/review.webp",
+            "backgroundAlt": "Mediterranean sea view with yellow blossoms at Aurelva",
+            "eyebrow": "GUEST REVIEWS",
+            "headingPart1": "Words from",
+            "headingPart2": "our guests.",
+            "description": "Stories and reflections from travelers who slowed down by the sea at Aurelva.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Testimonials", "href": "/testimonials" }
+            ]
+          },
+          "FAQBanner": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+            "headingPart1": "Before you",
+            "headingPart2": "float away.",
+            "description": "Helpful answers about check-in, suites, coastal dining, and tailored transfers at Aurelva.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "FAQ", "href": "/faq" }
+            ]
+          },
+          "PrivacyBanner": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "LEGAL",
+            "headingPart1": "Privacy",
+            "headingPart2": "Policy.",
+            "description": "How Aurelva Hotels & Resorts respects, protects, and handles your personal information.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Privacy Policy", "href": "/privacy-policy" }
+            ]
+          },
+          "TermsBanner": {
+            "backgroundImage": "/section-bg.webp",
+            "backgroundAlt": "Soft Mediterranean sky and clouds background",
+            "eyebrow": "LEGAL",
+            "headingPart1": "Terms &",
+            "headingPart2": "Conditions.",
+            "description": "Reservation guidelines, stay policies, and terms of service for Aurelva Hotels & Resorts.",
+            "breadcrumbs": [
+              { "name": "Home", "href": "/" },
+              { "name": "Terms & Conditions", "href": "/terms-and-conditions" }
+            ]
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+          "NexOilGasLegal1": {
+            "privacyPolicy": {
+              "updatedAt": "Last updated: May 2026",
+              "intro": "At Aurelva Hotels & Resorts, your privacy is fundamental to the hospitality we provide. This policy outlines how we collect, use, and safeguard your personal information.",
+              "sections": [
+                {
+                  "heading": "Information We Collect",
+                  "body": "We collect contact details, reservation preferences, and communication records that you voluntarily provide when booking a stay, requesting concierge services, or submitting an enquiry."
+                },
+                {
+                  "heading": "How We Use Your Information",
+                  "body": "Your details are used strictly to confirm reservations, personalize your coastal stay, arrange requested transfers or dining experiences, and respond promptly to guest enquiries."
+                },
+                {
+                  "heading": "Data Protection & Retention",
+                  "body": "We maintain strict physical and digital safeguards to protect your personal data and never sell or lease guest information to third parties."
+                }
+              ]
+            },
+            "termsAndConditions": {
+              "updatedAt": "Last updated: May 2026",
+              "intro": "Welcome to Aurelva Hotels & Resorts. By reserving a suite or using our website, you agree to the following guest stay and reservation terms.",
+              "sections": [
+                {
+                  "heading": "Reservations & Check-In",
+                  "body": "Check-in begins at 3:00 PM and check-out is at 11:00 AM. Early arrivals and late departures are accommodated whenever availability permits."
+                },
+                {
+                  "heading": "Modifications & Cancellations",
+                  "body": "Reservation changes or cancellations may be requested prior to arrival in accordance with the rate terms shown on your booking confirmation."
+                },
+                {
+                  "heading": "Guest Conduct & Property Care",
+                  "body": "To preserve a peaceful atmosphere across our terraces, pool, and private cove, we ask all guests to respect quiet hours and resort guidelines."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "NexOilGasServices1": {
+            "eyebrow": "CONCIERGE & EXPERIENCES",
+            "headingPart1": "Tailored",
+            "headingPart2": "services.",
+            "description": "Explore our signature resort services designed to bring ease, warmth, and coastal wonder to every day.",
+            "learnMoreText": "Explore service",
+            "items": [
+              {
+                "slug": "private-beach-cabanas",
+                "category": "Shoreline",
+                "title": "Private Beach Cabanas",
+                "shortDescription": "Reserved sun loungers, chilled refreshments, and attentive shoreline service on our secluded cove.",
+                "image": "/am-1.webp",
+                "imageAlt": "Private sandy cove with yellow striped loungers and umbrella",
+                "details": {
+                  "subtitle": "Uninterrupted ease along our private Mediterranean cove.",
+                  "overview": "Spend the day steps from crystal-clear turquoise waters in your own shaded cabana. Our shoreline team prepares fresh seasonal fruit, chilled citrus water, and plush towels so you can settle in from morning sun to golden hour.",
+                  "duration": "Full Day (09:00 AM – 06:30 PM)",
+                  "availability": "Daily for resort guests",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Dedicated shaded loungers with coastal views",
+                    "Chilled citrus towels and artisanal refreshments",
+                    "Direct shoreline dining and beverage service",
+                    "Complimentary snorkeling gear on request"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Two plush sunbeds and striped parasol",
+                    "Welcome Mediterranean fruit & carafe",
+                    "All-day beach attendant service"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              },
+              {
+                "slug": "coastal-spa-rituals",
+                "category": "Wellness",
+                "title": "Coastal Spa Rituals",
+                "shortDescription": "Restorative massages and botanical facials inside our sunlit limestone sanctuary overlooking the sea.",
+                "image": "/am-3.webp",
+                "imageAlt": "Limestone spa sanctuary with sea view arch and massage bed",
+                "details": {
+                  "subtitle": "Botanical therapies inspired by sea salt, olive oil, and warm stone.",
+                  "overview": "Set within quiet arched limestone suites, our spa rituals blend slow therapeutic bodywork with Mediterranean botanicals. Each session begins with an herbal tea ceremony and is tailored to restore calm and balance.",
+                  "duration": "60 – 90 Minutes",
+                  "availability": "Daily, 10:00 AM – 08:00 PM",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Private sea-view limestone treatment suites",
+                    "Cold-pressed olive and citrus essential oils",
+                    "Aromatherapy steam and relaxation terrace",
+                    "Tailored pressure and treatment pacing"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Pre-treatment herbal infusion",
+                    "Custom botanical massage or facial",
+                    "Access to the quiet relaxation lounge"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              },
+              {
+                "slug": "mediterranean-dining",
+                "category": "Culinary",
+                "title": "Coastal Terrace Dining",
+                "shortDescription": "Open-air seasonal tasting menus, sunset aperitifs, and private cliffside dinners.",
+                "image": "/am-2.webp",
+                "imageAlt": "Open-air coastal terrace restaurant overlooking the Mediterranean",
+                "details": {
+                  "subtitle": "Sun-ripened ingredients, wood-fired seafood, and panoramic sea views.",
+                  "overview": "Dine beneath woven pergola lanterns as the Mediterranean breeze drifts across the terrace. Our chefs craft daily menus from local fishermen, coastal orchards, and family-run vineyards.",
+                  "duration": "Lunch & Sunset Dinner",
+                  "availability": "Daily, 12:30 PM – 10:30 PM",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Fresh daily catch and wood-fired coastal dishes",
+                    "Curated regional wine and aperitif pairings",
+                    "Private sunset tables for special occasions",
+                    "Dietary and plant-forward menu options"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Priority sea-edge terrace seating",
+                    "Sommelier pairing guidance",
+                    "Artisanal bread and estate olive oil service"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              },
+              {
+                "slug": "infinity-pool-lounging",
+                "category": "Leisure",
+                "title": "Infinity Pool & Daybeds",
+                "shortDescription": "Panoramic oceanfront swimming with sunlit pergola daybeds and poolside refreshments.",
+                "image": "/am-5.webp",
+                "imageAlt": "Oceanfront infinity pool with yellow-flowered pergola and loungers",
+                "details": {
+                  "subtitle": "Where turquoise water meets the horizon.",
+                  "overview": "Float above the coastline in our heated saltwater infinity pool framed by flowering pergolas and warm travertine stone. Relax on cushioned daybeds with curated light bites and chilled spritzes delivered poolside.",
+                  "duration": "07:00 AM – 09:00 PM",
+                  "availability": "Daily for all guests",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Saltwater infinity edge overlooking the sea",
+                    "Shaded pergola daybeds and sun loungers",
+                    "Poolside artisanal menu and fresh juices",
+                    "Golden-hour ambient lighting"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Complimentary plush pool towels",
+                    "Sunscreen and after-sun mist amenities",
+                    "Dedicated poolside attendant service"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              },
+              {
+                "slug": "personal-fitness-studio",
+                "category": "Movement",
+                "title": "Sunlit Fitness & Yoga",
+                "shortDescription": "Ocean-facing cardio and strength studio with private sunrise yoga and mobility sessions.",
+                "image": "/am-4.webp",
+                "imageAlt": "Sunlit fitness studio with arched windows overlooking the sea",
+                "details": {
+                  "subtitle": "Move with natural light and sweeping coastal views.",
+                  "overview": "Framed by arched floor-to-ceiling windows, our studio pairs modern training equipment with open space for morning yoga, breathwork, and guided mobility sessions.",
+                  "duration": "60 Minutes (Private Sessions)",
+                  "availability": "Studio open 24/7; coaching by appointment",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Panoramic Mediterranean views while training",
+                    "Private sunrise yoga and breathwork coaching",
+                    "Modern cardio, free weights, and recovery mats",
+                    "Chilled infused water and fresh towels"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Full 24-hour studio access",
+                    "Yoga mats and recovery props",
+                    "Optional 1-on-1 instructor session"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              },
+              {
+                "slug": "private-coastal-transfers",
+                "category": "Concierge",
+                "title": "Private Coastal Transfers",
+                "shortDescription": "Seamless chauffeur airport pickups and scenic coastal arrivals arranged door-to-door.",
+                "image": "/contact.webp",
+                "imageAlt": "Sunlit limestone reception lounge with arched sea view at Aurelva",
+                "details": {
+                  "subtitle": "Arrive relaxed from the moment you touch down.",
+                  "overview": "Let our concierge handle every mile of your journey. Enjoy private luxury transfers from the airport or nearby harbors, complete with chilled refreshments and direct check-in upon arrival at Aurelva.",
+                  "duration": "Door-to-Door Transfer",
+                  "availability": "24/7 by advance reservation",
+                  "highlightsTitle": "Key Highlights",
+                  "highlights": [
+                    "Flight-tracked meet and greet on arrival",
+                    "Air-conditioned luxury coastal vehicles",
+                    "Chilled water and refreshing towels onboard",
+                    "Flexible scheduling for departures and excursions"
+                  ],
+                  "inclusionsTitle": "What's Included",
+                  "inclusions": [
+                    "Dedicated English-speaking chauffeur",
+                    "Luggage assistance and express check-in",
+                    "Complimentary onboard Wi-Fi and refreshments"
+                  ],
+                  "ctaText": "Reserve this service",
+                  "ctaHref": "/#contact",
+                  "backText": "Back to all services"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
