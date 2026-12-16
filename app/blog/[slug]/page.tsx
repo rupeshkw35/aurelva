@@ -1,53 +1,44 @@
 import { notFound } from "next/navigation";
-import Navbar from "@/components/Navbar";
+import { posts } from "@/data/resort";
 import PageBanner from "@/components/PageBanner";
-import BlogDetail from "@/components/BlogDetail";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData, PageBannerVariant } from "@/data/type";
+import { labels } from "@/data/resort";
+import Blog from "@/components/Blog";
+import { TextLink } from "@/components/PageBanner";
 
-const typedContent = contentData as ContentData;
-const posts =
-  typedContent.NexOilGas.sections.Blog.variants.NexOilGasBlog1.items;
+type Props = PageProps<"/blog/[slug]">;
 
 export function generateStaticParams() {
-  return posts.map((post) => ({
-    slug: post.slug,
-  }));
+  return posts.map((item) => ({ slug: item.href.split("/").pop()! }));
 }
 
-export default async function BlogDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+async function getItem({ params }: Props) {
   const { slug } = await params;
-  const post = posts.find((item) => item.slug === slug);
+  return posts.find((item) => item.href === `/blog/${slug}`) ?? notFound();
+}
 
-  if (!post) {
-    notFound();
-  }
+export async function generateMetadata(props: Props) {
+  const post = await getItem(props);
+  return { title: post.title, description: post.excerpt };
+}
 
-  const bannerData: PageBannerVariant = {
-    backgroundImage: post.image,
-    backgroundAlt: post.imageAlt,
-    eyebrow: post.category,
-    headingPart1: post.title,
-    headingPart2: "",
-    description: `${post.date} • ${post.readTime}`,
-    breadcrumbs: [
-      { name: "Home", href: "/" },
-      { name: "Journal", href: "/blog" },
-      { name: post.category, href: `/blog/${post.slug}` },
-    ],
-  };
-
+export default async function DetailPage(props: Props) {
+  const post = await getItem(props);
+  const banner = { backgroundImage: post.image, backgroundAlt: post.imageAlt, headingPart1: post.title };
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={bannerData} />
-      <BlogDetail post={post} />
-      <Footer />
-    </main>
+    <>
+      <PageBanner
+        data={{ ...banner, eyebrow: post.category, description: [post.date, post.readTime].join(" · ") }}
+      />
+      <article className="wrap space prose">
+        <p className="lead">{post.excerpt}</p>
+        {post.paragraphs.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+        <TextLink href="/blog">{labels.blogBack}</TextLink>
+      </article>
+      <div className="sand">
+        <Blog except={post.slug} />
+      </div>
+    </>
   );
 }

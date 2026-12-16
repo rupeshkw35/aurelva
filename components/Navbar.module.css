@@ -1,0 +1,187 @@
+.bar {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  color: var(--ink);
+  background: var(--paper);
+  transition: box-shadow .3s, background .3s;
+}
+.inner {
+  margin: auto;
+  width: min(91%, 1700px);
+  height: var(--header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bar[data-solid="true"] {
+  background: #fffefb;
+  box-shadow: 0 1px 0 var(--line), 0 6px 22px #18375109;
+}
+.logo {
+  width: clamp(156px, 14vw, 217px);
+}
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: brightness(0) saturate(100%) invert(17%) sepia(23%) saturate(1821%) hue-rotate(171deg) brightness(92%);
+}
+.bar nav,
+.group > button,
+.book {
+  display: flex;
+  align-items: center;
+}
+.bar nav {
+  gap: clamp(16px, 2vw, 40px);
+  font-size: clamp(13px, 1.04vw, 17px);
+  font-weight: 520;
+}
+.bar nav > a,
+.group > button {
+  padding-block: 16px;
+  transition: color .25s;
+}
+.group {
+  position: relative;
+}
+.group > button {
+  gap: 6px;
+}
+.group svg {
+  transition: transform .25s;
+}
+.group button[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.group > button:hover,
+.group button[aria-expanded="true"],
+.bar nav > a:hover {
+  color: var(--brass);
+}
+.dropdown {
+  position: absolute;
+  left: -22px;
+  width: max-content;
+  min-width: 218px;
+  padding: 10px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px #0d2d4d1a;
+}
+.dropdown a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  transition: background .2s;
+}
+.dropdown a:is(:hover, :focus-visible) {
+  background: var(--mist);
+}
+.book {
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-height: clamp(46px, 3.5vw, 56px);
+  gap: 16px;
+  justify-content: center;
+  background: var(--deep);
+  padding: 0 clamp(18px, 1.7vw, 30px);
+  border-radius: 50px;
+  color: white;
+  font-size: clamp(14px, 1vw, 16px);
+  font-weight: 540;
+  transition: background .25s;
+}
+.book svg {
+  transition: transform .25s;
+}
+.book:hover {
+  background: var(--blue);
+}
+.book:hover svg {
+  transform: translate(2px, -2px);
+}
+.toggle {
+  display: none;
+}
+@media (max-width: 1080px) {
+  .inner {
+    gap: 20px;
+  }
+  .bar nav {
+    display: none;
+    position: fixed;
+    inset: var(--header) 0 auto;
+    max-height: calc(100dvh - var(--header));
+    background: #fffefb;
+    padding: 6px 5% 32px;
+    font-size: 18px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    box-shadow: 0 12px 28px #0d2d4d20;
+  }
+  .bar[data-mobile="true"] nav {
+    display: block;
+  }
+  .group > button,
+  .bar nav > a {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+  }
+  .dropdown {
+    position: static;
+    background: var(--mist);
+    box-shadow: none;
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+  }
+  .dropdown a:hover {
+    color: var(--brass);
+  }
+  .book {
+    margin-left: auto;
+  }
+  .toggle {
+    display: grid;
+    place-items: center;
+    height: 44px;
+    width: 36px;
+  }
+  .toggle svg {
+    width: 26px;
+    height: 26px;
+  }
+}
+@media (max-width: 560px) {
+  .inner {
+    gap: 10px;
+    width: 91%;
+  }
+  .logo {
+    width: min(38vw, 160px);
+  }
+  .book {
+    min-height: 40px;
+    font-size: 12px;
+    gap: 7px;
+    padding: 0 14px;
+  }
+  .book svg {
+    width: 16px;
+  }
+}
+@media (max-width: 360px) {
+  .book {
+    padding: 0 10px;
+    gap: 4px;
+  }
+  .inner {
+    gap: 6px;
+  }
+}

@@ -1,53 +1,37 @@
 import { notFound } from "next/navigation";
-import Navbar from "@/components/Navbar";
+import { servicePages } from "@/data/resort";
 import PageBanner from "@/components/PageBanner";
-import ServiceDetail from "@/components/ServiceDetail";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData, PageBannerVariant } from "@/data/type";
+import { ServiceDetails } from "@/components/Details";
 
-const typedContent = contentData as ContentData;
-const services =
-  typedContent.NexOilGas.sections.Services.variants.NexOilGasServices1.items;
+type Props = PageProps<"/services/[slug]">;
 
 export function generateStaticParams() {
-  return services.map((service) => ({
-    slug: service.slug,
-  }));
+  return servicePages.map((item) => ({ slug: item.href.split("/").pop()! }));
 }
 
-export default async function ServiceDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+async function getItem({ params }: Props) {
   const { slug } = await params;
-  const service = services.find((item) => item.slug === slug);
+  return servicePages.find((item) => item.href === `/services/${slug}`) ?? notFound();
+}
 
-  if (!service) {
-    notFound();
-  }
+export async function generateMetadata(props: Props) {
+  const service = await getItem(props);
+  return { title: service.title, description: service.shortDescription };
+}
 
-  const bannerData: PageBannerVariant = {
+export default async function DetailPage(props: Props) {
+  const service = await getItem(props);
+  const banner = {
     backgroundImage: service.image,
     backgroundAlt: service.imageAlt,
-    eyebrow: service.category,
     headingPart1: service.title,
-    headingPart2: "",
-    description: service.shortDescription,
-    breadcrumbs: [
-      { name: "Home", href: "/" },
-      { name: "Services", href: "/services" },
-      { name: service.title, href: `/services/${service.slug}` },
-    ],
   };
-
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={bannerData} />
-      <ServiceDetail service={service} />
-      <Footer />
-    </main>
+    <>
+      <PageBanner
+        data={{ ...banner, eyebrow: service.category, description: service.shortDescription }}
+      />
+      <ServiceDetails item={service} single />
+    </>
   );
 }

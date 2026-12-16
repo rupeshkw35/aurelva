@@ -1,28 +1,36 @@
-import Navbar from "@/components/Navbar";
-import PageBanner from "@/components/PageBanner";
-import ServiceDetail from "@/components/ServiceDetail";
+import { banners, getService, labels, site } from "@/data/resort";
+import PageBanner, { Heading, TextLink } from "@/components/PageBanner";
+import { ServiceDetails } from "@/components/Details";
 import Reviews from "@/components/Reviews";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData } from "@/data/type";
 
-const typedContent = contentData as ContentData;
-const diningBanner =
-  typedContent.NexOilGas.sections.PageBanner.variants.DiningBanner;
-const diningService =
-  typedContent.NexOilGas.sections.Services.variants.NexOilGasServices1.items.find(
-    (item) => item.slug === "mediterranean-dining"
-  ) ??
-  typedContent.NexOilGas.sections.Services.variants.NexOilGasServices1.items[0];
+const dining = getService("mediterranean-dining");
+export const metadata = {
+  title: banners.DiningBanner.eyebrow,
+  description: banners.DiningBanner.description,
+};
 
 export default function DiningPage() {
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={diningBanner} />
-      <ServiceDetail service={diningService} />
+    <>
+      <PageBanner data={banners.DiningBanner} />
+      <section className="wrap space">
+        <Heading tag={labels.menu} first={labels.menuIntro}>
+          <TextLink href={dining.href}>{labels.details}</TextLink>
+        </Heading>
+        <div className="cards menu">
+          {site.dining.map((meal) => (
+            <div key={meal.title}>
+              <h3>{meal.title}</h3>
+              <div className="eyebrow">{meal.time}</div>
+              {meal.dishes.map((dish) => (
+                <p key={dish}>{dish}</p>
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
+      <ServiceDetails item={dining} />
       <Reviews />
-      <Footer />
-    </main>
+    </>
   );
 }

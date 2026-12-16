@@ -1,32 +1,49 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
+import { header, hero, nav } from "@/data/resort";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import "./globals.css";
+import "./sections.css";
+import "./forms.css";
 
-const plusJakarta = Plus_Jakarta_Sans({
-  variable: "--font-sans-jakarta",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const sans = localFont({
+  src: "../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2",
+  weight: "100 1000",
+  variable: "--sans",
 });
-
-const playfair = Playfair_Display({
-  variable: "--font-serif-playfair",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
+const serif = localFont({
+  src: [
+    {
+      path: "../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-normal.woff2",
+      weight: "300 700",
+      style: "normal",
+    },
+    {
+      path: "../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-italic.woff2",
+      weight: "300 700",
+      style: "italic",
+    },
+  ],
+  variable: "--serif",
 });
 
 export const metadata: Metadata = {
-  title: "Aurelva Hotels & Resorts",
-  description: "Check in. Float away. A little closer to paradise.",
+  title: { default: header.logoAlt, template: `%s | ${header.logoAlt}` },
+  description: [hero.headingLine1, hero.headingLine2, hero.subtitle].join(" "),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${plusJakarta.variable} ${playfair.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+    <html lang="en" data-scroll-behavior="smooth" className={`${sans.variable} ${serif.variable}`}>
+      <body id="top">
+        <a className="skip" href="#main">
+          {nav.skip}
+        </a>
+        <Navbar />
+        <main id="main">{children}</main>
+        <Footer />
+      </body>
     </html>
   );
 }

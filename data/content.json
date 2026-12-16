@@ -895,5 +895,322 @@
         }
       }
     }
+  },
+  "resort": {
+    "routes": {
+      "/faq": "/faqs",
+      "/rooms/deluxe-room": "/rooms/garden-room",
+      "/rooms/superior-room": "/rooms/ocean-suite",
+      "/rooms/premium-room": "/rooms/pool-villa",
+      "/rooms/luxury-suite": "/rooms/cliff-residence",
+      "/blog/taste-of-summer-coastal-dining": "/blog/at-the-sambal-table",
+      "/blog/art-of-slow-mornings": "/blog/morning-rituals",
+      "/blog/hidden-coves-mediterranean-escape": "/blog/a-day-in-uluwatu",
+      "/services/private-coastal-transfers": "/services/airport-transfers",
+      "/services/mediterranean-dining": "/services/private-dining",
+      "/services/coastal-spa-rituals": "/wellness#spa",
+      "/services/personal-fitness-studio": "/wellness#fitness",
+      "/services/private-beach-cabanas": "/amenities#beach",
+      "/services/infinity-pool-lounging": "/amenities#pool",
+      "/privacy-policy": "/faqs#privacy",
+      "/terms-and-conditions": "/faqs#terms"
+    },
+    "nav": {
+      "resort": "The Resort",
+      "rooms": "Rooms & Suites",
+      "dining": "Dining",
+      "experiences": "Experiences",
+      "gallery": "Gallery",
+      "amenities": "Amenities",
+      "wellness": "Spa & Wellness",
+      "services": "Services",
+      "offers": "Special Offers",
+      "reviews": "Guest Reviews",
+      "faqs": "FAQs",
+      "allRooms": "All rooms & suites",
+      "allExperiences": "All experiences",
+      "plan": "Plan your stay",
+      "skip": "Skip to content",
+      "primary": "Primary",
+      "mobile": "Mobile",
+      "toggle": "Toggle navigation menu",
+      "back": "Back to top",
+      "breadcrumb": "Breadcrumb",
+      "close": "Close"
+    },
+    "hero": {
+      "location": "Mediterranean Coast",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "show": "Show slide",
+      "scroll": "Scroll to explore"
+    },
+    "room": {
+      "all": "View all rooms",
+      "other": "Other rooms & suites",
+      "back": "Back to all rooms",
+      "highlights": "Suite Highlights",
+      "rate": "Starting Rate",
+      "capacity": "Capacity",
+      "size": "Suite Size",
+      "bed": "Bedding",
+      "view": "View",
+      "reserve": "Reserve this suite"
+    },
+    "labels": {
+      "blogBack": "Back to journal",
+      "moreStories": "More stories",
+      "allReviews": "All guest reviews",
+      "allFAQs": "All FAQs",
+      "seeAll": "Explore all amenities",
+      "discover": "Discover more",
+      "explore": "Explore the coast",
+      "viewExperiences": "View all experiences",
+      "backExperiences": "Back to experiences",
+      "reserveExperience": "Enquire about this experience",
+      "duration": "Duration",
+      "availability": "Availability",
+      "included": "What’s included",
+      "questions": "Planning your visit",
+      "emailHint": "Your email app will open with the details filled in. Send the draft there to reach our concierge.",
+      "draft": "Your enquiry is ready",
+      "sendDraft": "Open email draft",
+      "draftHint": "Send the draft in your email app to complete your enquiry.",
+      "services": "Resort services",
+      "details": "View details",
+      "menu": "From the kitchen",
+      "menuIntro": "A day on the terrace",
+      "legal": "Guest information",
+      "stars": "out of 5 stars",
+      "gallery": "View gallery"
+    },
+    "booking": {
+      "checkIn": "Check-in",
+      "checkOut": "Check-out",
+      "select": "Select date",
+      "guests": "Guests",
+      "adult": "Adult",
+      "adults": "Adults",
+      "child": "Child",
+      "children": "Children",
+      "age": "Ages 0–12",
+      "done": "Done",
+      "add": "Add",
+      "remove": "Remove",
+      "prevMonth": "Previous month",
+      "nextMonth": "Next month",
+      "search": "Check Availability",
+      "choose": "Choose your dates and the number of guests to see rooms that fit your party.",
+      "note": "Rates are estimates for one room. Our concierge will confirm availability and the final price by email.",
+      "more": "For larger groups or multiple rooms, please contact us.",
+      "empty": "Your party will need more than one room.",
+      "results": "Rooms for your stay",
+      "night": "night",
+      "nights": "nights",
+      "total": "Estimated total",
+      "selectRoom": "Request this room",
+      "change": "Change room",
+      "request": "Request a reservation",
+      "title": "Book your stay",
+      "subject": "Reservation enquiry",
+      "discount": "Extended stay rate",
+      "maxAdults": 6,
+      "maxChildren": 4,
+      "currency": "USD",
+      "locale": "en-US"
+    },
+    "banners": {
+      "booking": {
+        "eyebrow": "Reservations",
+        "headingPart1": "Book your",
+        "headingPart2": "stay.",
+        "backgroundImage": "/room-4.webp",
+        "backgroundAlt": "A Mediterranean bedroom and terrace framed by pink flowers"
+      },
+      "gallery": {
+        "eyebrow": "Aurelva in pictures",
+        "headingPart1": "Gallery",
+        "headingPart2": "",
+        "backgroundImage": "/about-2.webp",
+        "backgroundAlt": "The pool and hillside villages along the coast"
+      },
+      "wellness": {
+        "eyebrow": "Wellness",
+        "headingPart1": "Room to",
+        "headingPart2": "breathe.",
+        "backgroundImage": "/am-3.webp",
+        "backgroundAlt": "A sunlit massage room looking out to the water"
+      },
+      "amenities": {
+        "eyebrow": "Around Aurelva",
+        "headingPart1": "Resort",
+        "headingPart2": "amenities.",
+        "backgroundImage": "/am-5.webp",
+        "backgroundAlt": "The pool deck in the shade of a flowering pergola"
+      },
+      "offers": {
+        "eyebrow": "Plan your stay",
+        "headingPart1": "Special",
+        "headingPart2": "offers.",
+        "backgroundImage": "/about-2.webp",
+        "backgroundAlt": "Private daybeds beside the infinity pool"
+      }
+    },
+    "notFound": {
+      "code": "404",
+      "title": "Drifted off",
+      "end": "the coast.",
+      "description": "The page you are looking for could not be found. Return to the shore and continue exploring Aurelva.",
+      "link": "Return home"
+    },
+    "gallery": {
+      "categories": [
+        "All",
+        "Resort",
+        "Rooms & Suites",
+        "Dining",
+        "Experiences"
+      ],
+      "prev": "Previous photo",
+      "next": "Next photo"
+    },
+    "dining": [
+      {
+        "title": "Lunch",
+        "time": "12:30 PM – 3:00 PM",
+        "dishes": [
+          "Heirloom tomatoes, whipped ricotta and basil",
+          "Lemon linguine with clams",
+          "Grilled sea bream with wild fennel"
+        ]
+      },
+      {
+        "title": "Aperitivo",
+        "time": "5:00 PM – 7:00 PM",
+        "dishes": [
+          "Olives with rosemary and orange peel",
+          "Warm focaccia and estate olive oil",
+          "House citrus spritz"
+        ]
+      },
+      {
+        "title": "Dinner",
+        "time": "7:00 PM – 10:30 PM",
+        "dishes": [
+          "Courgette flowers with fresh herbs",
+          "Wood-fired catch of the day",
+          "Olive oil cake with lemon sorbet"
+        ]
+      }
+    ],
+    "offers": {
+      "minimumNights": 5,
+      "percent": 15,
+      "items": [
+        {
+          "title": "Stay a little longer",
+          "eyebrow": "Five nights or more",
+          "text": "Spend five nights or more by the sea and enjoy 15% off your room rate. The saving is included in your estimate when you select qualifying dates.",
+          "image": "/room-2.webp",
+          "imageAlt": "The arched sea-view balcony of the Superior Room",
+          "cta": "Choose your dates",
+          "href": "/booking"
+        },
+        {
+          "title": "Breakfast on the terrace",
+          "eyebrow": "Deluxe Room",
+          "text": "Step outside for fresh bread, orchard fruit and coffee under the pergola. Breakfast on the coastal terrace is included each morning with your Deluxe Room.",
+          "image": "/am-2.webp",
+          "imageAlt": "Morning light on the terrace dining tables",
+          "cta": "Discover the Deluxe Room",
+          "href": "/rooms/garden-room"
+        }
+      ]
+    },
+    "experiences": [
+      {
+        "slug": "sunset-sail",
+        "title": "Sunset Sail",
+        "category": "On the water",
+        "image": "/sail.webp",
+        "imageAlt": "A wooden sailboat beneath the limestone headland at sunset",
+        "shortDescription": "Follow the last light past hidden coves and limestone headlands.",
+        "details": {
+          "overview": "Meet your skipper at the harbour in the late afternoon. The boat follows the shore to a sheltered cove for a swim before turning west. As the sun slips behind the headland, share a plate of olives and local cheese on deck.",
+          "duration": "2 hours",
+          "availability": "Evenings, weather permitting",
+          "inclusions": [
+            "Return transfer to the harbour",
+            "Skipper and sailing boat",
+            "Aperitifs and a light supper"
+          ]
+        }
+      },
+      {
+        "slug": "balinese-kitchen",
+        "title": "The Coastal Kitchen",
+        "category": "At the table",
+        "image": "/kitchen.webp",
+        "imageAlt": "Fresh pasta made by hand with lemons and basil on the kitchen table",
+        "shortDescription": "Roll pasta by hand and sit down to lunch with the chef.",
+        "details": {
+          "overview": "Pick herbs on the walk to the terrace kitchen. Our chef will show you how to knead a simple dough, cut it into ribbons and finish it with the morning’s market produce. At noon, gather around the table for the meal you’ve made.",
+          "duration": "3 hours",
+          "availability": "Tuesday and Friday mornings",
+          "inclusions": [
+            "Small-group cooking lesson",
+            "Seasonal ingredients and a recipe card",
+            "Lunch overlooking the sea"
+          ]
+        }
+      },
+      {
+        "slug": "morning-yoga",
+        "title": "Morning Yoga",
+        "category": "Movement",
+        "image": "/yoga.webp",
+        "imageAlt": "A small morning yoga class on a stone terrace facing the sea",
+        "shortDescription": "Ease into the day with a gentle practice above the water.",
+        "details": {
+          "overview": "Follow the garden path to the quiet terrace before breakfast. A local instructor guides you through seated breathing, slow stretches and a short standing sequence, with variations for every level of experience.",
+          "duration": "60 minutes",
+          "availability": "Daily at 7:30 AM",
+          "inclusions": [
+            "Guided practice with an instructor",
+            "Mat, blocks and a fresh towel",
+            "Herbal tea after the class"
+          ]
+        }
+      }
+    ],
+    "wedding": {
+      "slug": "weddings",
+      "title": "Weddings & Events",
+      "category": "Celebrations",
+      "image": "/wedding.webp",
+      "imageAlt": "An intimate wedding aisle and white flowers above the Mediterranean",
+      "shortDescription": "Exchange vows on the sea terrace, then gather for dinner under the stars.",
+      "details": {
+        "subtitle": "A table for the people you love, overlooking the sea.",
+        "overview": "Our events team will walk the terraces with you to find the right setting. From a small ceremony under the olive trees to an evening of music and candlelight, we arrange the flowers, the menu and the timing of each toast.",
+        "duration": "Half or full day",
+        "availability": "By advance arrangement",
+        "highlightsTitle": "Key Highlights",
+        "highlights": [
+          "Private sea-view ceremony terrace",
+          "Seasonal menus created with our chef",
+          "Guest rooms and arrival arrangements"
+        ],
+        "inclusionsTitle": "What's Included",
+        "inclusions": [
+          "Dedicated event coordinator",
+          "Venue preparation and table settings",
+          "Personalised planning consultation"
+        ],
+        "ctaText": "Plan your celebration",
+        "ctaHref": "/contact",
+        "backText": "Back to all services"
+      }
+    }
   }
 }

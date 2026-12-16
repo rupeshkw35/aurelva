@@ -1,21 +1,18 @@
-import Navbar from "@/components/Navbar";
+import { banners } from "@/data/resort";
 import PageBanner from "@/components/PageBanner";
-import ServicesList from "@/components/ServicesList";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData } from "@/data/type";
+import { Services } from "@/components/Collections";
 
-const typedContent = contentData as ContentData;
-const servicesBanner =
-  typedContent.NexOilGas.sections.PageBanner.variants.ServicesBanner;
+const banner = banners.ServicesBanner;
+export const metadata = {
+  title: [banner.headingPart1, banner.headingPart2].join(" ").trim(),
+  description: banner.description,
+};
 
 export default function ServicesPage() {
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={servicesBanner} />
-      <ServicesList />
-      <Footer />
-    </main>
+    <>
+      <PageBanner data={banner} />
+      <Services />
+    </>
   );
 }

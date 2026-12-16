@@ -1,53 +1,73 @@
 import { notFound } from "next/navigation";
-import Navbar from "@/components/Navbar";
+import { roomList } from "@/data/resort";
 import PageBanner from "@/components/PageBanner";
-import RoomDetail from "@/components/RoomDetail";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData, PageBannerVariant } from "@/data/type";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { rooms, site } from "@/data/resort";
+import Rooms from "@/components/Rooms";
+import { Highlights } from "@/components/Details";
+import { Picture, TextLink } from "@/components/PageBanner";
 
-const typedContent = contentData as ContentData;
-const rooms =
-  typedContent.NexOilGas.sections.Rooms.variants.NexOilGasRooms1.items;
+type Props = PageProps<"/rooms/[slug]">;
 
 export function generateStaticParams() {
-  return rooms.map((room) => ({
-    slug: room.slug,
-  }));
+  return roomList.map((item) => ({ slug: item.href.split("/").pop()! }));
 }
 
-export default async function RoomDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+async function getItem({ params }: Props) {
   const { slug } = await params;
-  const room = rooms.find((item) => item.slug === slug);
+  return roomList.find((item) => item.href === `/rooms/${slug}`) ?? notFound();
+}
 
-  if (!room) {
-    notFound();
-  }
+export async function generateMetadata(props: Props) {
+  const room = await getItem(props);
+  return { title: room.title, description: room.description };
+}
 
-  const bannerData: PageBannerVariant = {
-    backgroundImage: room.image,
-    backgroundAlt: room.imageAlt,
-    eyebrow: "ROOMS & SUITES",
-    headingPart1: room.title,
-    headingPart2: "",
-    description: `${room.guests} • ${room.size} • ${room.view}`,
-    breadcrumbs: [
-      { name: "Home", href: "/" },
-      { name: "Rooms", href: "/rooms" },
-      { name: room.title, href: `/rooms/${room.slug}` },
-    ],
-  };
-
+export default async function DetailPage(props: Props) {
+  const room = await getItem(props);
+  const banner = { backgroundImage: room.image, backgroundAlt: room.imageAlt, headingPart1: room.title };
+  const copy = site.room;
+  const specs = [
+    [copy.capacity, room.guests],
+    [copy.size, room.size],
+    [copy.bed, room.bedType],
+    [copy.view, room.view],
+  ];
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={bannerData} />
-      <RoomDetail room={room} />
-      <Footer />
-    </main>
+    <>
+      <PageBanner
+        data={{
+          ...banner,
+          eyebrow: rooms.eyebrow,
+          description: [room.guests, room.size, room.view].join(" · "),
+        }}
+      />
+      <section className="wrap space split detail room">
+        <div>
+          <Picture photo={room} />
+          <p className="lead">{room.description}</p>
+          <Highlights title={copy.highlights} items={room.highlights} />
+          <TextLink href="/rooms">{copy.back}</TextLink>
+        </div>
+        <div className="details-panel">
+          <div className="eyebrow">{copy.rate}</div>
+          <h2>{room.pricePerNight}</h2>
+          <dl>
+            {specs.map(([key, value]) => (
+              <div key={key}>
+                <dt>{key}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+          <Link className="button" href={`/booking?room=${room.slug}`}>
+            {copy.reserve}
+            <ArrowUpRight size={18} />
+          </Link>
+        </div>
+      </section>
+      <Rooms except={room.slug} />
+    </>
   );
 }

@@ -1,23 +1,18 @@
-import Navbar from "@/components/Navbar";
+import { banners } from "@/data/resort";
 import PageBanner from "@/components/PageBanner";
 import Reviews from "@/components/Reviews";
-import WhyChooseUs from "@/components/WhyChooseUs";
-import Footer from "@/components/Footer";
-import contentData from "@/data/content.json";
-import type { ContentData } from "@/data/type";
 
-const typedContent = contentData as ContentData;
-const testimonialsBanner =
-  typedContent.NexOilGas.sections.PageBanner.variants.TestimonialsBanner;
+const banner = banners.TestimonialsBanner;
+export const metadata = {
+  title: [banner.headingPart1, banner.headingPart2].join(" ").trim(),
+  description: banner.description,
+};
 
 export default function TestimonialsPage() {
   return (
-    <main className="min-h-screen bg-[#0C2D57]">
-      <Navbar />
-      <PageBanner data={testimonialsBanner} />
-      <Reviews />
-      <WhyChooseUs />
-      <Footer />
-    </main>
+    <>
+      <PageBanner data={banner} />
+      <Reviews full />
+    </>
   );
 }
